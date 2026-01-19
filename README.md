@@ -34,7 +34,6 @@ I enjoy building hands-on projects to strengthen my skills. Some of my notable w
 - **Course Explorer (React):** Interactive platform for browsing courses and tracking progress.  
 - **Student Data Management System (Java):** CRUD application using Java OOP principles and algorithms to efficiently manage student records.  
 
-Check my [GitHub](https://github.com/NituPrajapati) for more projects and code samples.  
 
 ---
 
